@@ -2,7 +2,7 @@
 
 FROM alpine/git AS clone
 
-ARG BROUTER_VERSION=v1.7.9
+ARG BROUTER_VERSION=v1.7.10
 
 WORKDIR /src
 
